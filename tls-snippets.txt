@@ -1,0 +1,6 @@
+Aug 13 06:15:24 LAPTOP-UHLK6OMI tomcat10[82160]: Command line argument: -Djavax.net.debug=ssl,handshake
+Aug 13 06:15:24 LAPTOP-UHLK6OMI tomcat10[82160]:   "certificate" : {
+Aug 13 06:15:24 LAPTOP-UHLK6OMI tomcat10[82160]: Connector [https-openssl-nio-8443], TLS virtual host [_default_], certificate type [RSA] configured from keystore [/etc/tomcat10/ssl/tomcat.p12] using alias [tomcat] with trust store [null]
+Aug 13 06:15:25 LAPTOP-UHLK6OMI tomcat10[82160]: Deployment of deployment descriptor [/etc/tomcat10/Catalina/localhost/manager.xml] has finished in [631] ms
+Aug 13 06:15:25 LAPTOP-UHLK6OMI tomcat10[82160]: Deployment of deployment descriptor [/etc/tomcat10/Catalina/localhost/host-manager.xml] has finished in [287] ms
+Aug 13 06:15:25 LAPTOP-UHLK6OMI tomcat10[82160]: Deployment of web application directory [/var/lib/tomcat10/webapps/ROOT] has finished in [256] ms
